@@ -1,5 +1,5 @@
 ---
 draft: false
-title: "Handpicked Tours and Activities for Every Traveler"
+title: "Tours Guide"
 description: "Discover the best tours, day trips, and activities in top destinations. Real prices, honest reviews, and booking tips."
 ---
